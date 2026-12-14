@@ -10,7 +10,7 @@
 import React, { useEffect, useId, useState } from 'react';
 import {
   AbsoluteFill, Audio, Easing, Freeze, Img, OffthreadVideo, continueRender, delayRender,
-  interpolate, spring, staticFile, useCurrentFrame,
+  interpolate, Sequence, spring, staticFile, useCurrentFrame,
 } from 'remotion';
 import { EASE, bezier, mix, ramp } from './Polish';
 import captionsRaw from './captions.json';
@@ -414,6 +414,49 @@ const Isolation: React.FC<{ f: number; cam: Cam }> = ({ f, cam }) => {
   );
 };
 
+// ───────────── sound design ─────────────
+// Foley is synthesized (tools/synth_sfx.py, deterministic); whooshes/impacts are the Mixkit files bundled with the
+// shotcraft template (licence in public/sfx/CREDITS.md). Each cue is pinned to the frame of its action; volumes sit
+// under the narration (checked against the source mix after render).
+type Cue = { from: number; src: string; volume: number; dur?: number; note: string };
+// one dry paper tick each time a year mark passes the pin — accelerates and brakes with the tape
+const TICKS: Cue[] = (() => {
+  const out: Cue[] = [];
+  let last = -99;
+  for (let y = Y0 + 1; y <= Y1; y++) {
+    let fr = TL_GO;
+    while (fr < TL_LAND + 4 && yearAt(fr) < y - 0.02) fr++;
+    if (fr - last < 1) continue; // at top speed several years pass per frame: one tick per frame
+    const dense = fr - last < 3;
+    out.push({ from: fr, src: `paper-tick-${y % 2 ? 'a' : 'b'}.wav`, volume: dense ? 0.32 : 0.55, dur: 4, note: `tick ${y}` });
+    last = fr;
+  }
+  return out;
+})();
+const CUES: Cue[] = [
+  { from: 618, src: 'ink-drop.wav', volume: 0.6, note: 'ink drop lands on Berlin' },
+  { from: 621, src: 'ink-bleed.wav', volume: 0.5, note: 'ink soaks across the map (swell peaks mid-bleed)' },
+  { from: 686, src: 'paper-flutter.wav', volume: 0.5, note: 'paper dots pop up in East Berlin' },
+  { from: 704, src: 'whoosh-fast.mp3', volume: 0.2, note: 'swarm crosses into West Berlin (peak ≈ 721)' },
+  { from: 1015, src: 'transition-snap.mp3', volume: 0.35, note: 'tape ruler slides in' },
+  ...TICKS,
+  { from: TL_LAND, src: 'stamp-thunk.wav', volume: 0.55, note: 'tape stops dead on 1989' },
+  { from: 1049, src: 'swoosh-quick.mp3', volume: 0.22, note: 'tape slides out' },
+  { from: SK_START, src: 'sakuga-riser.wav', volume: 0.45, note: 'stop-motion push, gated on 3s, cuts at the tear' },
+  { from: SK_SWITCH - 15, src: 'impact-cine.mp3', volume: 0.38, note: 'low weight under the tear (peak = 1128)' },
+  { from: PB_START - 11, src: 'transition-soft.mp3', volume: 0.22, note: 'air into the Greta close-up' },
+  { from: PB_START, src: 'air-recede.wav', volume: 0.55, note: 'filter closes as the camera pulls away' },
+];
+const Sfx: React.FC = () => (
+  <>
+    {CUES.map((c, i) => (
+      <Sequence key={i} from={c.from} durationInFrames={c.dur} layout="none" name={`sfx ${c.note}`}>
+        <Audio src={staticFile(`sfx/${c.src}`)} volume={c.volume} />
+      </Sequence>
+    ))}
+  </>
+);
+
 // ───────────── fonts (registered synchronously, per SKILL principle 10) ─────────────
 const useFonts = () => {
   const [handle] = useState(() => delayRender('fonts'));
@@ -439,6 +482,7 @@ export const Main: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: '#d9cdb0', overflow: 'hidden' }}>
       <Audio src={SRC} />
+      <Sfx />
       <AbsoluteFill style={{
         transformOrigin: '0 0',
         transform: `translate(${cam.ox.toFixed(3)}px, ${cam.oy.toFixed(3)}px) scale(${cam.s.toFixed(5)}) rotate(${cam.rot.toFixed(3)}deg)`,

@@ -19,3 +19,15 @@ npm i
 ffmpeg -i public/src.mp4 -frames:v 1 public/plate0.png
 npx remotion render src/index.ts TwoGermanysFX out/two-germanys-fx.mp4 --crf=16
 ```
+
+## Sound design
+
+Cue table: `CUES` in `src/Main.tsx` (frame-pinned, under the narration). Foley is synthesized by
+`python3 tools/synth_sfx.py public/sfx`; whooshes/impact are Mixkit files from the template — see `public/sfx/CREDITS.md`.
+Audio-only re-render + mux (video unchanged):
+
+```bash
+npx remotion render src/index.ts TwoGermanysFX out/mix.wav --codec=wav
+ffmpeg -i out/two-germanys-fx.mp4 -i out/mix.wav -map 0:v -map 1:a -c:v copy \
+  -af "alimiter=limit=0.891:attack=2:release=40:level=disabled" -c:a aac -b:a 256k out/two-germanys-fx-sfx.mp4
+```
