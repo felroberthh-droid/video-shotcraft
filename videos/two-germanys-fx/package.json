@@ -1,0 +1,18 @@
+{
+  "name": "two-germanys-fx",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts TwoGermanysFX out/two-germanys-fx.mp4"
+  },
+  "dependencies": {
+    "@fontsource/eb-garamond": "^5.3.1",
+    "@remotion/cli": "^4.0.550",
+    "@remotion/renderer": "^4.0.550",
+    "@types/react": "^18.3.33",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.550",
+    "typescript": "^7.0.2"
+  }
+}
