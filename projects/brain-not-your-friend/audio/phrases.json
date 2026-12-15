@@ -1,0 +1,207 @@
+{
+ "voice": "af_heart",
+ "engine": "kokoro-onnx v1.0",
+ "duration": 43.845,
+ "phrases": [
+  {
+   "id": "h1",
+   "beat": "hook",
+   "text": "Your brain is secretly",
+   "gap": 0,
+   "start": 0.25,
+   "end": 1.583
+  },
+  {
+   "id": "h2",
+   "beat": "hook",
+   "text": "sabotaging your happiness.",
+   "gap": 0.05,
+   "start": 1.633,
+   "end": 3.174
+  },
+  {
+   "id": "o1",
+   "beat": "open",
+   "text": "And the weirdest part?",
+   "gap": 0.75,
+   "start": 3.924,
+   "end": 5.056
+  },
+  {
+   "id": "o2",
+   "beat": "open",
+   "text": "It thinks it's protecting you.",
+   "gap": 0.35,
+   "start": 5.406,
+   "end": 6.828
+  },
+  {
+   "id": "o3",
+   "beat": "open",
+   "text": "Here's why.",
+   "gap": 0.5,
+   "start": 7.328,
+   "end": 8.151
+  },
+  {
+   "id": "m1",
+   "beat": "story",
+   "text": "Imagine you want to try something new.",
+   "gap": 0.85,
+   "start": 9.001,
+   "end": 11.025
+  },
+  {
+   "id": "m2",
+   "beat": "story",
+   "text": "Your brain immediately says:",
+   "gap": 0.3,
+   "start": 11.325,
+   "end": 12.915
+  },
+  {
+   "id": "m3",
+   "beat": "story",
+   "text": "What if you fail?",
+   "gap": 0.12,
+   "start": 13.035,
+   "end": 14.017
+  },
+  {
+   "id": "m4",
+   "beat": "story",
+   "text": "You want to talk to someone?",
+   "gap": 0.35,
+   "start": 14.367,
+   "end": 15.773
+  },
+  {
+   "id": "m5",
+   "beat": "story",
+   "text": "What if they reject you?",
+   "gap": 0.12,
+   "start": 15.893,
+   "end": 17.187
+  },
+  {
+   "id": "m6",
+   "beat": "story",
+   "text": "You want to change your life?",
+   "gap": 0.35,
+   "start": 17.537,
+   "end": 18.94
+  },
+  {
+   "id": "m7",
+   "beat": "story",
+   "text": "What if things get worse?",
+   "gap": 0.12,
+   "start": 19.06,
+   "end": 20.341
+  },
+  {
+   "id": "m8",
+   "beat": "story",
+   "text": "Your brain loves familiar situations,",
+   "gap": 0.6,
+   "start": 20.941,
+   "end": 23.217
+  },
+  {
+   "id": "m9",
+   "beat": "story",
+   "text": "even when they make you unhappy.",
+   "gap": 0.08,
+   "start": 23.297,
+   "end": 24.888
+  },
+  {
+   "id": "m10",
+   "beat": "story",
+   "text": "Why?",
+   "gap": 0.5,
+   "start": 25.388,
+   "end": 25.924
+  },
+  {
+   "id": "m11",
+   "beat": "story",
+   "text": "Because your brain often prefers",
+   "gap": 0.3,
+   "start": 26.224,
+   "end": 27.958
+  },
+  {
+   "id": "m12",
+   "beat": "story",
+   "text": "predictable discomfort",
+   "gap": 0.05,
+   "start": 28.008,
+   "end": 29.383
+  },
+  {
+   "id": "m13",
+   "beat": "story",
+   "text": "over uncertain happiness.",
+   "gap": 0.05,
+   "start": 29.433,
+   "end": 31.004
+  },
+  {
+   "id": "p1",
+   "beat": "payoff",
+   "text": "Here's the secret:",
+   "gap": 0.85,
+   "start": 31.854,
+   "end": 32.933
+  },
+  {
+   "id": "p2",
+   "beat": "payoff",
+   "text": "Just because something feels scary",
+   "gap": 0.3,
+   "start": 33.233,
+   "end": 34.892
+  },
+  {
+   "id": "p3",
+   "beat": "payoff",
+   "text": "doesn't mean it's dangerous.",
+   "gap": 0.05,
+   "start": 34.942,
+   "end": 36.407
+  },
+  {
+   "id": "p4",
+   "beat": "payoff",
+   "text": "Sometimes,",
+   "gap": 0.7,
+   "start": 37.107,
+   "end": 37.932
+  },
+  {
+   "id": "p5",
+   "beat": "payoff",
+   "text": "it means you're growing.",
+   "gap": 0.12,
+   "start": 38.052,
+   "end": 39.131
+  },
+  {
+   "id": "e1",
+   "beat": "end",
+   "text": "So, are you listening to your fear...",
+   "gap": 0.95,
+   "start": 40.081,
+   "end": 41.885
+  },
+  {
+   "id": "e2",
+   "beat": "end",
+   "text": "or actually living your life?",
+   "gap": 0.4,
+   "start": 42.285,
+   "end": 43.845
+  }
+ ]
+}

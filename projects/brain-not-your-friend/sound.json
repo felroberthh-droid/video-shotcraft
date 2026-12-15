@@ -1,0 +1,388 @@
+{
+ "music": {
+  "gain": 0.14,
+  "switchAt": 31.7,
+  "xfade": 1.2,
+  "a": {
+   "file": "bgm-sneaky-snitch.mp3",
+   "offset": 0,
+   "credit": "\"Sneaky Snitch\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  },
+  "b": {
+   "file": "bgm-carefree.mp3",
+   "offset": 0,
+   "credit": "\"Carefree\" Kevin MacLeod (incompetech.com), CC BY 4.0"
+  }
+ },
+ "cues": [
+  {
+   "time": 1.2,
+   "file": "artisticdude-swishes/swish-3.wav",
+   "gain": 0.22,
+   "why": "camera pulls back to reveal the puppet strings"
+  },
+  {
+   "time": 1.68,
+   "file": "bart-squeak-toys/squeak toy/squeak toy - squeak1.wav",
+   "gain": 0.16,
+   "why": "brain yanks the strings"
+  },
+  {
+   "time": 1.98,
+   "file": "bart-squeak-toys/squeak toy/squeak toy - squeak2.wav",
+   "gain": 0.14,
+   "why": "second yank"
+  },
+  {
+   "time": 2.74,
+   "file": "rubberduck-water-40/bubble_02.ogg",
+   "gain": 0.6,
+   "why": "happiness balloon pops"
+  },
+  {
+   "time": 2.76,
+   "file": "kenney-impact/impactSoft_medium_000.ogg",
+   "gain": 0.3,
+   "why": "pop body"
+  },
+  {
+   "time": 3.42,
+   "file": "artisticdude-swishes/swish-10.wav",
+   "gain": 0.2,
+   "why": "slide transition"
+  },
+  {
+   "time": 3.55,
+   "file": "ez-boings/bing_01_0.mp3",
+   "gain": 0.16,
+   "why": "brain bounces in"
+  },
+  {
+   "time": 5.72,
+   "file": "kenney-impact/impactMetal_light_000.ogg",
+   "gain": 0.3,
+   "why": "helmet lands"
+  },
+  {
+   "time": 5.95,
+   "file": "kenney-interface/pluck_001.ogg",
+   "gain": 0.3,
+   "why": "speech bubble pops"
+  },
+  {
+   "time": 7.35,
+   "file": "artisticdude-swishes/swish-2.wav",
+   "gain": 0.18,
+   "why": "arrow draws"
+  },
+  {
+   "time": 8.52,
+   "file": "artisticdude-swishes/swish-10.wav",
+   "gain": 0.2,
+   "why": "slide transition"
+  },
+  {
+   "time": 9.05,
+   "file": "kenney-impact/footstep_wood_000.ogg",
+   "gain": 0.22,
+   "why": "Sam walks"
+  },
+  {
+   "time": 9.4,
+   "file": "kenney-impact/footstep_wood_001.ogg",
+   "gain": 0.2,
+   "why": "walk"
+  },
+  {
+   "time": 9.75,
+   "file": "kenney-impact/footstep_wood_002.ogg",
+   "gain": 0.22,
+   "why": "walk"
+  },
+  {
+   "time": 10.1,
+   "file": "kenney-impact/footstep_wood_003.ogg",
+   "gain": 0.2,
+   "why": "walk"
+  },
+  {
+   "time": 10.45,
+   "file": "kenney-impact/footstep_wood_004.ogg",
+   "gain": 0.18,
+   "why": "walk"
+  },
+  {
+   "time": 11.58,
+   "file": "aeva-boing/boing.flac",
+   "gain": 0.28,
+   "why": "brain lands in front of the door"
+  },
+  {
+   "time": 11.62,
+   "file": "kenney-interface/error_002.ogg",
+   "gain": 0.2,
+   "why": "STOP sign"
+  },
+  {
+   "time": 13.04,
+   "file": "kenney-interface/pluck_002.ogg",
+   "gain": 0.28,
+   "why": "thought bubble"
+  },
+  {
+   "time": 13.4,
+   "file": "kenney-impact/impactSoft_heavy_000.ogg",
+   "gain": 0.32,
+   "why": "FAIL stamp"
+  },
+  {
+   "time": 14.12,
+   "file": "artisticdude-swishes/swish-10.wav",
+   "gain": 0.2,
+   "why": "slide transition"
+  },
+  {
+   "time": 14.72,
+   "file": "kenney-interface/pluck_001.ogg",
+   "gain": 0.28,
+   "why": "HI! bubble"
+  },
+  {
+   "time": 15.89,
+   "file": "kenney-interface/pluck_002.ogg",
+   "gain": 0.26,
+   "why": "imagined rejection"
+  },
+  {
+   "time": 16.34,
+   "file": "kenney-impact/impactSoft_heavy_001.ogg",
+   "gain": 0.32,
+   "why": "NOPE stamp"
+  },
+  {
+   "time": 16.4,
+   "file": "joedeshon-slide-whistle/79671__joedeshon__slide-whistle-down-01.wav",
+   "gain": 0.16,
+   "why": "Sam deflates",
+   "maxDur": 1.1
+  },
+  {
+   "time": 17.32,
+   "file": "artisticdude-swishes/swish-10.wav",
+   "gain": 0.2,
+   "why": "slide transition"
+  },
+  {
+   "time": 17.95,
+   "file": "antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass01.wav",
+   "gain": 0.25,
+   "why": "step toward NEW LIFE"
+  },
+  {
+   "time": 18.4,
+   "file": "antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass02.wav",
+   "gain": 0.25,
+   "why": "step"
+  },
+  {
+   "time": 19.06,
+   "file": "artisticdude-swishes/swish-12.wav",
+   "gain": 0.24,
+   "why": "storm cloud dragged in"
+  },
+  {
+   "time": 19.65,
+   "file": "ylmir-rain/1.ogg",
+   "gain": 0.12,
+   "why": "rain",
+   "maxDur": 1.1
+  },
+  {
+   "time": 19.9,
+   "file": "rubberduck-general-100-2/sfx100v2_thunder_01.ogg",
+   "gain": 0.2,
+   "why": "lightning",
+   "maxDur": 0.85
+  },
+  {
+   "time": 20.67,
+   "file": "artisticdude-swishes/swish-10.wav",
+   "gain": 0.2,
+   "why": "slide transition"
+  },
+  {
+   "time": 21.0,
+   "file": "artisticdude-swishes/swish-5.wav",
+   "gain": 0.2,
+   "why": "brain draws the bubble"
+  },
+  {
+   "time": 21.95,
+   "file": "artisticdude-swishes/swish-6.wav",
+   "gain": 0.18,
+   "why": "bubble drawing continues"
+  },
+  {
+   "time": 22.92,
+   "file": "rubberduck-water-40/bubble_01.ogg",
+   "gain": 0.32,
+   "why": "bubble closes"
+  },
+  {
+   "time": 23.45,
+   "file": "rubberduck-water-40/bubble_03.ogg",
+   "gain": 0.2,
+   "why": "little rain cloud appears"
+  },
+  {
+   "time": 23.85,
+   "file": "bart-squeak-toys/squeak toy/squeak toy - squeak3.wav",
+   "gain": 0.12,
+   "why": "brain pats the bubble"
+  },
+  {
+   "time": 25.12,
+   "file": "artisticdude-swishes/swish-10.wav",
+   "gain": 0.2,
+   "why": "slide transition"
+  },
+  {
+   "time": 25.4,
+   "file": "kenney-interface/question_001.ogg",
+   "gain": 0.3,
+   "why": "WHY? pops"
+  },
+  {
+   "time": 26.25,
+   "file": "kenney-impact/impactWood_light_000.ogg",
+   "gain": 0.28,
+   "why": "scale appears"
+  },
+  {
+   "time": 28.21,
+   "file": "kenney-impact/impactPlank_medium_000.ogg",
+   "gain": 0.32,
+   "why": "grey box lands"
+  },
+  {
+   "time": 29.63,
+   "file": "kenney-impact/impactWood_light_001.ogg",
+   "gain": 0.28,
+   "why": "yellow box lands"
+  },
+  {
+   "time": 30.45,
+   "file": "ez-boings/bing_02.mp3",
+   "gain": 0.16,
+   "why": "brain jumps"
+  },
+  {
+   "time": 30.88,
+   "file": "kenney-impact/impactMetal_heavy_000.ogg",
+   "gain": 0.22,
+   "why": "scale slams to the familiar side"
+  },
+  {
+   "time": 31.42,
+   "file": "artisticdude-swishes/swish-10.wav",
+   "gain": 0.2,
+   "why": "slide transition"
+  },
+  {
+   "time": 33.62,
+   "file": "kenney-digital/lowDown.ogg",
+   "gain": 0.22,
+   "why": "scary shadow looms"
+  },
+  {
+   "time": 33.65,
+   "file": "kenney-rpg/creak1.ogg",
+   "gain": 0.16,
+   "why": "tension"
+  },
+  {
+   "time": 35.1,
+   "file": "bart-squeak-toys/squeak toy/squeak toy - squeak5.wav",
+   "gain": 0.16,
+   "why": "monster shrinks to a tiny scribble"
+  },
+  {
+   "time": 35.7,
+   "file": "kenney-impact/impactGlass_light_000.ogg",
+   "gain": 0.25,
+   "why": "bubble cracks"
+  },
+  {
+   "time": 36.04,
+   "file": "rubberduck-water-40/bubble_02.ogg",
+   "gain": 0.55,
+   "why": "bubble pops"
+  },
+  {
+   "time": 36.82,
+   "file": "artisticdude-swishes/swish-10.wav",
+   "gain": 0.2,
+   "why": "slide transition"
+  },
+  {
+   "time": 37.2,
+   "file": "kenney-interface/maximize_002.ogg",
+   "gain": 0.2,
+   "why": "sprout grows"
+  },
+  {
+   "time": 38.15,
+   "file": "ez-boings/bung_01.mp3",
+   "gain": 0.18,
+   "why": "Sam stretches taller"
+  },
+  {
+   "time": 38.65,
+   "file": "kenney-jingles/jingles_PIZZI01.ogg",
+   "gain": 0.2,
+   "why": "bloom sparkle"
+  },
+  {
+   "time": 39.82,
+   "file": "artisticdude-swishes/swish-10.wav",
+   "gain": 0.2,
+   "why": "slide transition"
+  },
+  {
+   "time": 40.1,
+   "file": "kenney-interface/question_002.ogg",
+   "gain": 0.18,
+   "why": "brain whispers"
+  },
+  {
+   "time": 42.45,
+   "file": "kenney-rpg/doorOpen_1.ogg",
+   "gain": 0.3,
+   "why": "bright door opens"
+  },
+  {
+   "time": 42.75,
+   "file": "antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass03.wav",
+   "gain": 0.2,
+   "why": "walking to the door"
+  },
+  {
+   "time": 43.2,
+   "file": "antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass04.wav",
+   "gain": 0.18,
+   "why": "walk"
+  },
+  {
+   "time": 43.65,
+   "file": "antoine-nature/Nature Sounds Pack/Footstep/FootstepGrass05.wav",
+   "gain": 0.16,
+   "why": "walk"
+  },
+  {
+   "time": 44.05,
+   "file": "kenney-jingles/jingles_PIZZI03.ogg",
+   "gain": 0.18,
+   "why": "warm ending chime"
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "lead": 0.25,
+ "_note": "gap = silence inserted BEFORE this phrase (seconds). Each entry = one caption cue.",
+ "phrases": [
+  {
+   "id": "h1",
+   "beat": "hook",
+   "text": "Your brain is secretly",
+   "gap": 0
+  },
+  {
+   "id": "h2",
+   "beat": "hook",
+   "text": "sabotaging your happiness.",
+   "gap": 0.05
+  },
+  {
+   "id": "o1",
+   "beat": "open",
+   "text": "And the weirdest part?",
+   "gap": 0.75
+  },
+  {
+   "id": "o2",
+   "beat": "open",
+   "text": "It thinks it's protecting you.",
+   "gap": 0.35
+  },
+  {
+   "id": "o3",
+   "beat": "open",
+   "text": "Here's why.",
+   "gap": 0.5
+  },
+  {
+   "id": "m1",
+   "beat": "story",
+   "text": "Imagine you want to try something new.",
+   "gap": 0.85
+  },
+  {
+   "id": "m2",
+   "beat": "story",
+   "text": "Your brain immediately says:",
+   "gap": 0.3
+  },
+  {
+   "id": "m3",
+   "beat": "story",
+   "text": "What if you fail?",
+   "gap": 0.12
+  },
+  {
+   "id": "m4",
+   "beat": "story",
+   "text": "You want to talk to someone?",
+   "gap": 0.35
+  },
+  {
+   "id": "m5",
+   "beat": "story",
+   "text": "What if they reject you?",
+   "gap": 0.12
+  },
+  {
+   "id": "m6",
+   "beat": "story",
+   "text": "You want to change your life?",
+   "gap": 0.35
+  },
+  {
+   "id": "m7",
+   "beat": "story",
+   "text": "What if things get worse?",
+   "gap": 0.12
+  },
+  {
+   "id": "m8",
+   "beat": "story",
+   "text": "Your brain loves familiar situations,",
+   "gap": 0.6
+  },
+  {
+   "id": "m9",
+   "beat": "story",
+   "text": "even when they make you unhappy.",
+   "gap": 0.08
+  },
+  {
+   "id": "m10",
+   "beat": "story",
+   "text": "Why?",
+   "gap": 0.5
+  },
+  {
+   "id": "m11",
+   "beat": "story",
+   "text": "Because your brain often prefers",
+   "gap": 0.3
+  },
+  {
+   "id": "m12",
+   "beat": "story",
+   "text": "predictable discomfort",
+   "gap": 0.05
+  },
+  {
+   "id": "m13",
+   "beat": "story",
+   "text": "over uncertain happiness.",
+   "gap": 0.05
+  },
+  {
+   "id": "p1",
+   "beat": "payoff",
+   "text": "Here's the secret:",
+   "gap": 0.85
+  },
+  {
+   "id": "p2",
+   "beat": "payoff",
+   "text": "Just because something feels scary",
+   "gap": 0.3
+  },
+  {
+   "id": "p3",
+   "beat": "payoff",
+   "text": "doesn't mean it's dangerous.",
+   "gap": 0.05
+  },
+  {
+   "id": "p4",
+   "beat": "payoff",
+   "text": "Sometimes,",
+   "gap": 0.7
+  },
+  {
+   "id": "p5",
+   "beat": "payoff",
+   "text": "it means you're growing.",
+   "gap": 0.12
+  },
+  {
+   "id": "e1",
+   "beat": "end",
+   "text": "So, are you listening to your fear...",
+   "gap": 0.95
+  },
+  {
+   "id": "e2",
+   "beat": "end",
+   "text": "or actually living your life?",
+   "gap": 0.4
+  }
+ ]
+}
